@@ -1,3 +1,25 @@
+# Batik Guard 8in1 - Obyek Pengamatan Neural Index
+
+Pusat perhatian maintenance dan kendali pabrik.
+Diamati dan dikendalikan oleh Practical Application.
+
+Sistem pengamatnya di sini:
+https://github.com/asuveleikha-ai/praktek.aplikasi_autonomouse-batik
+Buka: index_neural.html
+
+### 8in1 yang Diamati
+
+Ketel Uap, Pipa + Stop Kran, Glassmeter Isometrik, Turbin Turbo,
+Alternator + DC, PLN, Pompa + IPAL, ESP32S3
+
+### Cara Kerja WiFi (Rencana Koneksi Real)
+
+1. ESP32S3 di tiap alat kirim suhu, volume, RPM, Watt via WiFi
+2. Neural Index baca data itu dan tampilkan lampu Hijau / Kuning / Merah
+3. Kalau Merah, Neural Index kirim perintah STOP OTOMATIS + buka kran + alirkan air dingin ke Jambangan > IPAL
+
+Saat ini mode demo. Firmware ESP32 akan dihubungkan ke endpoint yang sama dengan Neural Index.
+
 # KETTEL UAP PLAN B - OBSERVASI
 
 > Practical Application Observasi, Alat Kendali dan Maintenance Purna Jual. Ini bukan game. Ini tidak ada orang lain yang punya, kita doang.
